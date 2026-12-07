@@ -1,0 +1,4 @@
+# archives / local config
+*.rar
+*.zip
+config.local.js
